@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=69", "setuptools-scm>=8", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openkite"
+dynamic = ["version"]
+description = "OpenKite trading assistant packaged as a modular Python application."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "OpenKite Contributors" }]
+keywords = ["openai-agents", "mcp", "kite", "gradio", "trading"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+  "openai-agents>=0.0.7",
+  "gradio>=5.0.0",
+  "python-dotenv>=1.0.0",
+  "click>=8.1.0",
+  "screenercli>=0.1.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-org/openkite"
+Issues = "https://github.com/your-org/openkite/issues"
+
+[project.scripts]
+openkite = "openkite.cli:entrypoint"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["openkite*"]
+
+[tool.setuptools.package-data]
+openkite = ["prompts/*.txt"]
+
+[tool.setuptools_scm]
+write_to = "openkite/_version.py"
+fallback_version = "0.1.0"
