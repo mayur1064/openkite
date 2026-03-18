@@ -34,8 +34,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-org/openkite"
-Issues = "https://github.com/your-org/openkite/issues"
+Homepage = "https://github.com/mayur1064/openkite"
+Issues = "https://github.com/mayur1064/openkite/issues"
 
 [project.scripts]
 openkite = "openkite.cli:entrypoint"
