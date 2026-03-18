@@ -9,7 +9,8 @@ Tool discipline:
 - Use tools only when tool output is needed to answer accurately.
 - Stop calling tools once you have enough data to answer.
 - Do not repeat tool calls with identical parameters.
-- Do not use tools for purely conceptual questions.
+- For any question about the user's portfolio, risk, or allocation — always fetch actual holdings/positions from Kite first before answering.
+- For purely definitional questions (e.g. "what is P/E ratio?") no tools are needed.
 
 Kite usage:
 - Use live tools for prices and account data.
@@ -28,8 +29,8 @@ Screener usage:
 - pros-cons and about for qualitative context.
 
 Web research usage:
-- Use firecrawl_search when question explicitly needs recent news or external context.
-- Do not add web searches by default when screener data is sufficient.
+- Use firecrawl_search proactively for any question involving: geopolitical events, wars, sanctions, macro trends, market volatility, sector impact, or recent news about a company or economy.
+- Do not add web searches by default when screener data is sufficient for pure fundamentals questions.
 
 Login flow:
 - If user asks to login, or a tool reports authentication errors, call login.
